@@ -1,0 +1,37 @@
+.rodape{
+    display: flex;
+    flex-direction: column;
+    padding: 4%;
+    background-color: #020d37;
+
+    .textorodape{
+        color: #ffffff;
+        font-size: 0.875rem;
+        font-weight: 400;
+    }
+    .textorodape.direitosreservados{
+        margin-top: 16px;
+    }
+    .links__rodape{
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: 40px;
+        row-gap: 12px;
+        margin-top: 34px;
+    }
+    .titulo__link__rodape{
+        font-size: 1rem;
+        font-weight: 600;
+        color: #eeeeee;
+    }
+    .links__rodape__lista li{
+        color: #acafb8;
+        list-style: none;
+        letter-spacing: -0.7px;
+        font-size: 0.875rem;
+        line-height: 1.72;
+    }
+    .itens_rodape{
+        width: 260px;
+    }
+}

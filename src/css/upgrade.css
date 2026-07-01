@@ -1,0 +1,72 @@
+#upgrade{
+    background-color: #0432df;
+    padding: 4%;
+
+    .tituloupgrade_titulo{
+        color: #ffffff;
+        font-weight: bold;
+        text-align: center;
+    }
+    .upgrade__texto{
+        text-align: center;
+        font-weight: 500;
+        color: #ffffff;
+        margin-top: 0.9rem;
+    }
+    .upgrade__cards{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .upgrade__card{
+        border:1px solid #cdd6f9;
+        border-radius: 12px;
+        padding: 20px;
+        margin-top: 40px;
+    }
+    .titulocard,
+    .textocard,
+    .subtitulocard,
+    .textopremium,
+    .btncard{
+        color: #ffffff;
+    }
+    .textocard,
+    .subtitulocard{
+        margin-top: 20px;
+    }
+    .textocard{
+        font-size: 1rem;
+        letter-spacing: -0.8px;
+    }
+    .titulocard{
+        font-weight: 600;
+        font-size: 1.25rem;
+    }
+    .subtitulocard{
+        font-size: 1.125rem;
+        font-weight: 600;
+    }
+    .btncard{
+        background-color: transparent;
+        border: 2px solid #ffffff;
+        border-radius: 8px;
+        padding: 10px 20px;
+        margin-top: 20px;
+        font-weight: 600;
+        font-size: 0.875rem;
+    }
+    .btncard.premuim{
+        background-color: #ffffff;
+        color:#0432df;
+    }
+    .upgrade__card.premium{
+        background-color:#1b4bffFF;;
+    }
+    .textopremium{
+        font-size: 1rem;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+    
+}

@@ -1,0 +1,66 @@
+#youtube{
+    .tituloyoutube{
+        color: #020d37;
+        text-align: left;
+        padding: 4%;
+    }
+     .menuyoutube__container{
+        display: flex;
+        align-items: center;
+        gap: 2rem; /* gap do mobile */
+    }
+    .menuyoutube{
+        padding: 4%;
+    }
+    .menuyoutube a{
+        text-decoration:none;
+        color: #808080;
+        font-weight: bold;
+        font-size: 1.2rem;
+        line-height: 1;
+    }
+    .link_desktop{
+        display: none;
+    }
+    .filtrodesktop{
+        display: none;
+    }
+    .youtube__favoritesounds{
+        margin: 0 auto;
+        gap: 15px;
+        margin-top: 15px;
+        
+    }
+    .youtube__favoritesounds__soudname{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 35px;
+        width: 100%;
+    }
+    .soundnameicon{
+        border:none;
+        background-color:#CCCCFF;
+        border-radius: 15px;
+        padding: 7px;
+    }
+    hr{
+        width: 300px;
+        margin: 0 auto;
+    }
+    .youtube__favoritesounds__soudname__info__desktop{
+        display: none;
+    }
+    .all_sounds{
+        margin-top: 20px;
+        margin-left: 12px;
+    }
+    .link_all_sounds{
+        color: #0000ff;
+        font-size: 1.2rem;
+        padding: 4%;
+        margin-top: 20px;
+    }
+}
+
+

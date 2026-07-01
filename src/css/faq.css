@@ -1,0 +1,88 @@
+#faq{
+    overflow: hidden;
+
+    .textodepoimentos{
+        color:#f59e00;
+        font-size: 0.875rem;
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    .titulodepoimentos{
+        color:#020d37;
+        font-size: 1.25rem;
+        font-weight: 600;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .swiper {
+        width: 90%;
+        height: auto;
+        margin-top: 12px;
+        margin-bottom: 50px;
+        padding-bottom: 35px; /*espaço para os botões de paginação*/
+        overflow: hidden;
+    }
+
+    .swiper-wrapper{
+        align-items: stretch;
+    }
+
+    .swiper-pagination {
+        bottom: 0 !important;
+    }
+
+    .swiper-slide {
+        height: auto;
+        text-align: center;
+        font-size: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid #d3d3d3;
+        border-radius:8px;
+        overflow: hidden;
+    } 
+
+    .swiper-slide img {
+        display: block;
+        object-fit: cover;
+    }
+
+    .swiper-slide-titulo{
+        font-size: 0.875rem;
+        color: #4c526a;
+        width: 265px;
+        margin-top: 20px;
+    }
+
+    .card-depoimento{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .swiper-slide .foto-perfil-depoimento{
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+        flex-shrink: 0;
+        margin-top: 20px;
+    }
+
+    .nomedepoimento{
+        color: #020d37;
+        font-size: 1.125rem;
+        font-weight: 600;
+    }
+
+    .profissaotexto{
+        color: #acafb8;
+        font-size: 0.875rem;
+        font-weight: 500;
+        margin-bottom: 12px;
+    }
+}
